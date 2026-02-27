@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Legends Scroll Quest</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div id="loading-screen">
+  <div class="loading-box">
+    <h1>Loading your quest...</h1>
+    <div class="loading-bar">
+      <div class="loading-fill"></div>
+    </div>
+  </div>
+</div>
+
+<div id="progress-bar"></div>
+
+<div id="hud">
+  <div>Width: <span id="width"></span></div>
+  <div>Height: <span id="height"></span></div>
+  <div>Device: <span id="device"></span></div>
+</div>
+
+<div id="boss-warning">⚠️ Boss Approaching!</div>
+
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>Mobile Legends Arena</h1>
+    <button id="startBtn">Start Quest</button>
+  </div>
+</section>
+
+<section class="level locked level1">
+  <div class="level-content">
+    <h2>Level 1 - Jungle Ambush</h2>
+    <div class="heroes">
+      <div class="card"><img src="assets/heroes/alucard.jpg"><h3>Alucard</h3></div>
+      <div class="card"><img src="assets/heroes/miya.jpg"><h3>Miya</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="level locked level2">
+  <div class="level-content">
+    <h2>Level 2 - River Clash</h2>
+    <div class="heroes">
+      <div class="card"><img src="assets/heroes/gusion.jpg"><h3>Gusion</h3></div>
+      <div class="card"><img src="assets/heroes/layla.jpg"><h3>Layla</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="level locked level3">
+  <div class="level-content">
+    <h2>Level 3 - Mid Lane Siege</h2>
+    <div class="heroes">
+      <div class="card"><img src="assets/heroes/tigreal.jpg"><h3>Tigreal</h3></div>
+      <div class="card"><img src="assets/heroes/valir.jpg"><h3>Valir</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="level locked level4">
+  <div class="level-content">
+    <h2>Level 4 - Base Invasion</h2>
+    <div class="heroes">
+      <div class="card"><img src="assets/heroes/karina.jpg"><h3>Karina</h3></div>
+      <div class="card"><img src="assets/heroes/hayabusa.jpg"><h3>Hayabusa</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="boss locked">
+  <div class="boss-box">
+    <h2>Final Boss - Abyss Lord</h2>
+    <div class="boss-hp">
+      <div id="bossHP"></div>
+    </div>
+    <button id="attackBtn">Attack</button>
+  </div>
+</section>
+
+<script src="index.js"></script>
+</body>
+</html>
